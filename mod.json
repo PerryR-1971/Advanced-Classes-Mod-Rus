@@ -1,0 +1,45 @@
+{
+  "caption": {
+    "Cn_Simp": "",
+    "en_US": "ACM 1.2 Beta - Russification",
+    "ru_RU": "ACM 1.2 Beta - Русификация",
+    "ua_UA": ""
+  },
+  "description": {
+    "full": {
+      "Cn_Simp": "",
+      "en_US": "readme_rus.txt",
+      "ru_RU": "readme_rus.txt",
+      "ua_UA": ""
+    },
+    "short": {
+      "Cn_Simp": "",
+      "en_US": "Russian localization for Advanced Classes Mod 1.2 Beta (ERA 3). Includes updated skill and spell descriptions, Field Training, Map Events, Might and Magic quests and war machine talents. ACM by Perry R, with contributions from AlfWithCake, anti-victor, daemon_n and Sandris.",
+      "ru_RU": "Русская локализация Advanced Classes Mod 1.2 Beta (ERA 3). Обновлены описания навыков и заклинаний, добавлены полевая подготовка, события на карте, задания Might and Magic и таланты боевых машин. Автор ACM: Perry R, при содействии AlfWithCake, anti-victor, daemon_n и Sandris.",
+      "ua_UA": ""
+    }
+  },
+  "author": "PerryR",
+  "homepage": "https://github.com/PerryR-1971/Advanced-Classes-Mod-Rus",
+  "icon": {
+    "file": "iv.ico",
+    "index": 0
+  },
+  "mod_version": "1.19",
+  "priority": 3,
+  "compatibility": {
+    "class": "default",
+    "entries": {},
+    "requires": [
+      "Advanced Classes Mod"
+    ],
+    "load_after": [
+      "Advanced Classes Mod"
+    ]
+  },
+  "platform": "era",
+  "info_version": "1.0",
+  "plugins": {},
+  "category": "localization",
+  "support": "http://heroescommunity.com/viewthread.php3?TID=41718"
+}
